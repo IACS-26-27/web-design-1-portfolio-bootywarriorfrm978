@@ -17,25 +17,48 @@ body {
   background: #f0f0f0;
   color: #333;
 }
+
 h2 {
-  color: #0033a0;
+  color: #ffffff;
   text-decoration: underline;
-  text-decoration-color: #c6093b;
+  text-decoration-color: #ffffff;
   margin-bottom: 8px;
 }
+
 p {
   margin-top: 0;
 }
 
 main {
+  background-image: url(photos/background.png);
   /* Make sure our content can scroll the hero away */
   min-height: 100dvh;
-  max-width: 35em; /* choose a width for text */
-  line-height: 1.8; /* choose a line spacing */
-  font-size: 18px; /* choose a font size */
-  margin: 0 auto; /* center the content */
+  max-width: 35em;
+  /* choose a width for text */
+  line-height: 1.8;
+  /* choose a line spacing */
+  font-size: 18px;
+  /* choose a font size */
+  margin: 0 auto;
+  /* center the content */
 }
 
-main { padding: 1rem; overflow-wrap: anywhere; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 4px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero { transition: none; } }
+main {
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero {
+    transition: none;
+  }
+}
